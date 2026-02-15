@@ -1,0 +1,12 @@
+<div class="complaint-details">
+  <div class="card">
+    <h2>Complaint Details</h2>
+
+<div *ngIf="complaint">
+  <p><b>Title:</b> {{ complaint.title }}</p>
+  <p><b>Description:</b> {{ complaint.description }}</p>
+  <p><b>Issue Type:</b> {{ complaint.issueType }}</p>
+  <p><b>Status:</b> {{ complaint.status }}</p>
+</div>
+</div>
+</div>

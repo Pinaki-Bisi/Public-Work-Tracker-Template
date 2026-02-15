@@ -1,0 +1,74 @@
+<div class="complaint-create">
+  <div class="card">
+
+    <h2>Report an Issue</h2>
+
+    <form (ngSubmit)="submitComplaint()">
+
+      <div class="form-group">
+        <label>Title</label>
+        <input type="text"
+          [(ngModel)]="complaint.title"
+          name="title"
+          required>
+      </div>
+
+      <div class="form-group">
+        <label>Description</label>
+        <textarea
+          [(ngModel)]="complaint.description"
+          name="description"
+          required>
+        </textarea>
+      </div>
+
+      <div class="form-group">
+        <label>Issue Type</label>
+        <select
+          [(ngModel)]="complaint.issue_type"
+          name="issue_type"
+          required>
+          <option value="">Select Issue Type</option>
+          <option value="Road">Road</option>
+          <option value="Water">Water</option>
+          <option value="Electricity">Electricity</option>
+        </select>
+      </div>
+
+      <div class="form-group">
+        <label>Latitude</label>
+        <input type="number"
+          step="any"
+          [(ngModel)]="complaint.latitude"
+          name="latitude">
+      </div>
+
+      <div class="form-group">
+        <label>Longitude</label>
+        <input type="number"
+          step="any"
+          [(ngModel)]="complaint.longitude"
+          name="longitude">
+      </div>
+
+      <div class="form-group">
+        <label>Image URL</label>
+        <input type="text"
+          [(ngModel)]="complaint.image_url"
+          name="image_url">
+      </div>
+      
+      <div class="form-group">
+        <label>Upload Photo</label>
+        <input type="file"
+               (change)="onFileSelected($event)">
+      </div>
+
+      <button type="submit" class="submit-btn">
+        Submit Complaint
+      </button>
+
+    </form>
+
+  </div>
+</div>

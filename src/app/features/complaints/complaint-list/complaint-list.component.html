@@ -1,0 +1,32 @@
+<div class="complaint-list">
+  <div class="table-container">
+    <h2>All Complaints</h2>
+
+<table border="1" width="100%">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Title</th>
+      <th>Issue</th>
+      <th>Status</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr *ngFor="let complaint of complaints">
+      <td>{{ complaint.id }}</td>
+      <td>{{ complaint.title }}</td>
+      <td>{{ complaint.issueType }}</td>
+      <td>{{ complaint.status }}</td>
+      <td>
+        <button (click)="(complaint.id)">View</button>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+<br>
+<button routerLink="/complaints/create">Submit Complaint</button>
+
+</div>
+</div>

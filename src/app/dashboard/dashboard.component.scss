@@ -1,0 +1,131 @@
+$primary: #3f51b5;
+$secondary: #5c6bc0;
+$background: #f4f6fa;
+$sidebar-bg: #1f2937;
+$text-light: #ffffff;
+$card-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+
+.dashboard-container {
+  display: flex;
+  height: 100vh;
+  background-color: $background;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background-color: $sidebar-bg;
+  color: $text-light;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 25px;
+
+  .profile-section {
+    text-align: center;
+
+    .avatar {
+      width: 70px;
+      height: 70px;
+      background-color: $secondary;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      font-weight: bold;
+      margin: 0 auto 15px;
+    }
+
+    .username {
+      margin: 5px 0;
+    }
+
+    .role {
+      font-size: 13px;
+      opacity: 0.7;
+    }
+  }
+
+  .menu {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+
+    .menu-btn {
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      background-color: $secondary;
+      color: white;
+      transition: 0.3s;
+
+      &:hover {
+        background-color: lighten($secondary, 8%);
+      }
+
+      &.logout {
+        background-color: #e53935;
+
+        &:hover {
+          background-color: #c62828;
+        }
+      }
+    }
+  }
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  padding: 50px;
+
+  .welcome-title {
+    margin-bottom: 40px;
+    font-size: 26px;
+    font-weight: 600;
+    color: #2c3e50;
+  }
+
+  .action-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+  }
+
+  .action-card {
+    background: white;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: $card-shadow;
+    cursor: pointer;
+    transition: 0.3s;
+
+    h3 {
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    p {
+      font-size: 14px;
+      color: #666;
+    }
+
+    &:hover {
+      transform: translateY(-5px);
+    }
+
+    &.create {
+      border-left: 6px solid #43a047;
+    }
+
+    &.list {
+      border-left: 6px solid #1e88e5;
+    }
+
+    &.details {
+      border-left: 6px solid #fb8c00;
+    }
+  }
+}
